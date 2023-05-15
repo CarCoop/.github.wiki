@@ -1,9 +1,9 @@
 # UI相關文件
 
-## 相關連結
+## 設計稿
 
 - [wire frame](https://whimsical.com/FVMNcYXV71YLfBpCa5MTLz)
-- [UI規範](https://www.figma.com/file/Hull1J0N54MWRXVi3xd55k/Untitled?node-id=1%3A3&t=Dwv3mJn5oNQIFgDR-1)
+- [首頁](https://whimsical.com/E4L4YAHcTQPfuwfDfj1QSt)
 
 ## Logo
 
@@ -12,6 +12,8 @@
 ## UI規範
    
 ![112bc2576a7c499c](https://user-images.githubusercontent.com/53959780/235345668-976b9287-235b-4650-8740-fbcdddf43063.png)
+
+- [UI規範](https://www.figma.com/file/Hull1J0N54MWRXVi3xd55k/Untitled?node-id=1%3A3&t=Dwv3mJn5oNQIFgDR-1)
 
 ## 參考資料
 

@@ -5,7 +5,7 @@
 ### user
 
 ```JavaScript
-// post, /user, 使用者填個人資料
+// post, /api/user, 使用者填個人資料
 {
   // required
   "name": "Richard",
@@ -29,6 +29,7 @@
 司機發起行程：
 
 ```JavaScript
+// post, /api/driver/trips, 司機發起行程
 {
   "uid": "1", // required
   "destination": "敦化南路二段76號", //required
@@ -44,6 +45,7 @@
 乘客發起行程：
 
 ```JavaScript
+// post, /api/passenger/trips, 乘客發起行程
 {
   "uid": "1",  //required
   "destination": "敦化南路二段76號", /required

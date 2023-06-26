@@ -2,10 +2,13 @@
 
 ## 範本
 
-### [tag: user]
+### tag: user
 ```
-[method: POST]
-[endpoint: /api/user]
+method: POST
+endpoint: /api/user
+parameter: {
+    
+}
 ``` 
 
 

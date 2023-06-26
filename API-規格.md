@@ -9,8 +9,8 @@ method: POST,
 path: /api/user,
 token: need (or null),
 parameter: {
-    email: string, require
-    password: hash, require
+    email: string, require   // 電子郵件
+    password: hash, require  // 密碼要哈希表
     age: int
     create: datetime, auto
 },

@@ -3,8 +3,10 @@
 ## 範本
 
 ### [tag: user]
-### [method: POST]
-### [endpoint: /api/user] 
+```
+[method: POST]
+[endpoint: /api/user]
+``` 
 
 
 ## 第一版

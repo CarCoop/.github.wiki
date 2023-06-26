@@ -2,15 +2,42 @@
 
 ## 範本
 
-### tag: user
+### user
 ```
-method: POST
-endpoint: /api/user
+description: user login,
+method: POST,
+path: /api/user,
+token: need (or null),
 parameter: {
-    
+    email: string, require
+    password: hash, require
+    age: int
+    create: datetime, auto
+},
+success response: {
+    code: 200
+    cookies: JWT token
+},
+error response: {
+    password wrong: {
+        code: 400
+        content: "password error"
+    },
+    email not found: {
+        code: 400
+        content: "email not found"
+    }
+    .
+    .
+    .
+    .
+    .
+    .
 }
 ``` 
 
+
+***
 
 ## 第一版
 

@@ -74,6 +74,68 @@ _**GET /api/facebook/callback**_
 ***
 
 ### TAG: task
+_**POST /api/task/create/driver/:user_id**_
+* HTTP Method
+  * POST
+* Description
+  * 在司機要建立一張新的TASK的時候，會先自動填上該司機的基本資訊
+* Parameter
+  * No
+* Request body
+  * id ( 當前頁面的 user id )
+* Token
+  ```
+  {
+    Header: JWT  // 確認已經登入了才可以創建 TASK
+  }
+  ```
+* Response
+  * Success
+  * Status code: 200
+  * data type - JSON
+  ```
+  {
+    "userName": "Herman"
+    "carNumber" "AAC-8888"
+  }
+  ```
+
+_**POST /api/task/create/driver/**_
+* HTTP Method
+  * POST
+* Description
+  * 司機建立一張新的TASK
+* Parameter
+  * No
+* Request body
+  ```
+  {
+    "departureTime": "2023-06-25 16:00:00" // 發車時間
+    "departurePoint": "南港捷運站"          // 發車地點
+    "destination": "基隆火車站"             // 目的地
+    "fare": 40                             // 車資
+    "Seat": 2                              // 提供座位數
+    "Suitcase: True                        // 是否可以攜帶行李箱
+    "Pet": True                            // 剩餘寵物空位
+  }
+  ```
+* Token
+  ```
+  {
+    Header: JWT  // 確認已經登入了才可以創建 TASK
+  }
+  ```
+* Response
+  * Success
+  * Status code: 200
+  * data type - JSON
+  ```
+  {
+   return to Home Page
+  }
+  ```
+
+
 _**POST /api/task/findDriver**_
 * HTTP Method
   * POST
@@ -116,4 +178,3 @@ _**POST /api/task/findPassenger**_
   * Success
   * Status code: 200
   * data type - JSON
-
